@@ -1,0 +1,8 @@
+Hello!
+
+My name is Akshita.
+
+I am learning Git and GitHub
+as part of Assignment 1.
+
+This is my first GitHub project.
