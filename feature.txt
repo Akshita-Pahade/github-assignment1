@@ -1,0 +1,4 @@
+This is my first Git branch.
+
+I am learning how to create
+and manage branches in Git.
